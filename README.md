@@ -15,7 +15,7 @@
 
 ## 在线体验
 
-https://<你的用户名>.github.io/crosslink/
+https://china2141.github.io/CrossLink/
 
 ---
 
@@ -37,4 +37,4 @@ two games, two ways to win, one entrance.
 
 ## Live Demo
 
-https://<你的用户名>.github.io/crosslink/
+https://china2141.github.io/CrossLink/
