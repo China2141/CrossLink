@@ -12,6 +12,7 @@
 - AI 对手：多难度，纯前端运行
 - 响应式：手机、平板、桌面自适应
 - 离线可玩：PWA 支持，装到桌面即开即战
+- 动态棋盘：实时渲染背景，随对局流转生光
 
 ## 在线体验
 
@@ -34,6 +35,7 @@ two games, two ways to win, one entrance.
 - AI opponent: multiple difficulty levels, runs purely in the browser
 - Responsive: adapts to phone, tablet and desktop
 - Offline play: PWA support, install to desktop and play anytime
+- Dynamic board: a live-rendered backdrop that glows and shifts with every move
 
 ## Live Demo
 
